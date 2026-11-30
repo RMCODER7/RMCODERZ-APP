@@ -94,6 +94,14 @@
     }
   ],
   "tv_shows": [
+       {
+      "id": "tv6",
+      "name": "OTT ALL",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRt4-ESXtSDNdyDFmV5mck0e7zN3musi7b-P5B_T8iaaw&s=10",
+      "study_link": "https://og-vibestream.ai.studio/",
+      "tag": "LIVE",
+      "color": "#E11D48"
+    },
     {
       "id": "tv2",
       "name": "Netflix",
